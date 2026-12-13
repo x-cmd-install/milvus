@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 46,854 · **Forks**: 4,368 · **Open issues**: 17,893 · **Contributors**: 387
+- **Stars**: 46,863 · **Forks**: 4,370 · **Open issues**: 17,896 · **Contributors**: 387
 
 ## Totals (cumulative)
 
-- **Releases**: 185 · **Merged PRs**: 28973 · **Open PRs**: 515 · **Closed issues**: 16772 · **Open issues**: 1121 · **Commits**: 26496
+- **Releases**: 185 · **Merged PRs**: 28973 · **Open PRs**: 524 · **Closed issues**: 16772 · **Open issues**: 1124 · **Commits**: 26496
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 535 | 304 | 119 | 300 | 489 |
-| last60d | 2026-10-13 | 9 | 1211 | 388 | 303 | 471 | 966 |
-| 90d | 2026-09-13 | 13 | 1550 | 432 | 446 | 569 | 1225 |
-| last180d | 2026-06-15 | 21 | 2851 | 482 | 1199 | 745 | 2201 |
-| 360d | 2025-12-17 | 40 | 4900 | 503 | 2376 | 792 | 3720 |
-| last720d | 2024-12-22 | 87 | 8529 | 508 | 4630 | 882 | 4999 |
+| 30d | 2026-11-13 | 3 | 518 | 304 | 118 | 288 | 382 |
+| last60d | 2026-10-14 | 9 | 1185 | 395 | 296 | 471 | 869 |
+| 90d | 2026-09-14 | 13 | 1533 | 440 | 439 | 571 | 1131 |
+| last180d | 2026-06-16 | 21 | 2835 | 491 | 1191 | 746 | 2139 |
+| 360d | 2025-12-18 | 40 | 4883 | 512 | 2363 | 795 | 3671 |
+| last720d | 2024-12-23 | 87 | 8514 | 517 | 4625 | 884 | 4999 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for milvus lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:23:40Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:09:35Z._
