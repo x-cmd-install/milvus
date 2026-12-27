@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2743,
       "digest": "sha256:404417a936c5133c0c1e0344601b9cb3a12a6ef34263e488f26de45f363270de",
-      "download_count": 12,
+      "download_count": 27,
       "created_at": "2026-12-25T08:56:23Z",
       "updated_at": "2026-12-25T08:56:24Z",
       "browser_download_url": "https://github.com/milvus-io/milvus/releases/download/v3.0.8/milvus-standalone-docker-compose-gpu.yaml"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2764,
       "digest": "sha256:6fe5650437c50b9cbe8cdbcf231454a736b916f67bce11042d9eeca15a28bbb0",
-      "download_count": 70,
+      "download_count": 178,
       "created_at": "2026-12-25T08:56:24Z",
       "updated_at": "2026-12-25T08:56:25Z",
       "browser_download_url": "https://github.com/milvus-io/milvus/releases/download/v3.0.8/milvus-standalone-docker-compose.yaml"
