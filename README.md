@@ -14,15 +14,15 @@ x install milvus
 
 ## Code insight
 
-Total: **2,900,067** lines of code across **7955** files in the top 5 languages.
+Total: **2,926,953** lines of code across **8001** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,882,805 | 205,257 | 229,675 | 6151 |
-| Cpp | 430,195 | 29,929 | 39,833 | 677 |
-| Python | 374,940 | 19,695 | 39,502 | 489 |
-| CHeader | 98,238 | 22,088 | 16,489 | 609 |
-| Json | 31,762 | 0 | 0 | 29 |
+| Go | 1,908,625 | 207,127 | 231,723 | 6199 |
+| Cpp | 430,866 | 29,864 | 39,819 | 675 |
+| Python | 375,101 | 19,699 | 39,542 | 490 |
+| CHeader | 98,091 | 22,118 | 16,468 | 607 |
+| Json | 31,784 | 0 | 0 | 30 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.0.8` (2026-12-16)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 46,970 · **Forks**: 4,393 · **Open issues**: 18,191 · **Contributors**: 399
+- **Stars**: 46,973 · **Forks**: 4,394 · **Open issues**: 18,221 · **Contributors**: 401
 
 ## Totals (cumulative)
 
-- **Releases**: 186 · **Merged PRs**: 29438 · **Open PRs**: 551 · **Closed issues**: 16922 · **Open issues**: 1269 · **Commits**: 26800
+- **Releases**: 186 · **Merged PRs**: 29486 · **Open PRs**: 550 · **Closed issues**: 16945 · **Open issues**: 1276 · **Commits**: 26834
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 640 | 347 | 126 | 355 | 553 |
-| last60d | 2026-10-31 | 6 | 1281 | 440 | 305 | 570 | 1055 |
-| 90d | 2026-10-01 | 10 | 1803 | 477 | 479 | 663 | 1427 |
-| last180d | 2026-07-03 | 21 | 3113 | 518 | 1191 | 867 | 2371 |
-| 360d | 2026-01-04 | 40 | 5174 | 541 | 2429 | 938 | 3956 |
-| last720d | 2025-01-09 | 83 | 8743 | 547 | 4656 | 1026 | 5205 |
+| 30d | 2026-12-01 | 2 | 663 | 339 | 143 | 354 | 594 |
+| last60d | 2026-11-01 | 6 | 1328 | 437 | 327 | 576 | 1096 |
+| 90d | 2026-10-02 | 10 | 1851 | 475 | 501 | 669 | 1468 |
+| last180d | 2026-07-04 | 21 | 3159 | 516 | 1212 | 874 | 2412 |
+| 360d | 2026-01-05 | 39 | 5201 | 539 | 2434 | 945 | 3997 |
+| last720d | 2025-01-10 | 83 | 8775 | 545 | 4673 | 1033 | 5233 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for milvus lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:41:23Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:40:48Z._
